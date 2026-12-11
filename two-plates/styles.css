@@ -46,3 +46,12 @@
 }
 #guest-phone[aria-invalid="true"] { border-color: #a21c3d; }
 .plate-workspace .contact-help, .plate-workspace .pickup-detail { font-size: .9rem; line-height: 1.5; margin: .45rem 0 1rem; }
+
+/* Accessibility pass (Dec 2026): readable contrast on buttons, small text and text over the films. Look unchanged otherwise. */
+.pill{background:#c92f4b}
+.pill:hover{background:#b8283f}
+#receipt-no{background:transparent}
+.footnote,.demo-boundary,.pickup-choice small,.pickup-choice>span:last-child,.summary-copy>p:not(.eyebrow),#pay-note,#summary-detail{color:#6e5359}
+.footnote{font-size:12px}
+.hero-note,.hero-title .eyebrow,.hero-title h1,.hero-title>p,.scroll-note{text-shadow:0 1px 3px #000c,0 0 14px #0009}
+.hero-note{background:#1a0c1499;padding:10px 14px;border-radius:12px;margin-left:-14px}
